@@ -1,5 +1,7 @@
 # argocd-gitops
 
+**Live site:** [https://gerardrecinto.github.io/argocd-gitops/](https://gerardrecinto.github.io/argocd-gitops/)
+
 ![ArgoCD GitOps logo](docs/assets/logo.svg)
 
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-2.x-EF7B4D?logo=argo&logoColor=white)
